@@ -4,6 +4,8 @@ Development deployments are published on every git push:
   - https://github.com/swissguesthousebhutan/website/actions/workflows/publish.yml
 - with Netlify
   - https://app.netlify.com/projects/swissguesthouse/deploys
+- a Vercel deployment was also attempted, but unfortunately, doesn't work, because Python seems to be missing on the build host
+  - https://vercel.com/patrick-pfeifers-projects/vercel-deployment/deployments
 
 The production website is currently published on a cloud server, hosted by [Hetzner](https://hetzner.cloud).
 
